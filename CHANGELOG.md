@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project aims to follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Security
+
+- Require `httparty >= 0.25.1, < 0.26` to prevent authorization headers and cookies from being forwarded across origins during redirects.
+- Require `addressable >= 2.10.0, < 3.0` for development to exclude versions affected by URI normalization and denial-of-service vulnerabilities.
+
 ## [1.1.1]
 
 ### Security

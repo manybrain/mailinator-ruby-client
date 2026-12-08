@@ -17,9 +17,9 @@ Gem::Specification.new do |gem|
 
   gem.required_ruby_version = ">= 2.7"
 
-  gem.add_dependency "httparty", ">= 0.24", "< 0.25"
+  gem.add_dependency "httparty", ">= 0.25.1", "< 0.26"
 
-  gem.add_development_dependency "addressable", ">= 2.9", "< 3.0"
+  gem.add_development_dependency "addressable", ">= 2.10.0", "< 3.0"
   gem.add_development_dependency "minitest", ">= 5.26", "< 6.0"
   gem.add_development_dependency "rake", ">= 13.4", "< 14.0"
   gem.add_development_dependency "webmock", ">= 3.26.2", "< 4.0"
